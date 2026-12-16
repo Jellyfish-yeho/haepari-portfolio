@@ -1,9 +1,9 @@
-import { Analytics } from "@vercel/analytics/next";
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import { JetBrains_Mono } from "next/font/google";
 // 한글 본문 폰트: 화면에 나온 글자가 들어 있는 조각(약 40KB)만 받는 분할 파일
 import "pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css";
+import { VisitAnalytics } from "@/components/analytics/VisitAnalytics";
 import { profile } from "@/content/profile";
 import "./fonts/pretendard-fallback.css";
 import "./globals.css";
@@ -43,7 +43,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html lang="ko" className={`${galmuri.variable} ${jetbrainsMono.variable}`}>
       <body className="bg-deep font-sans text-ink print:bg-white">
         {children}
-        <Analytics />
+        <VisitAnalytics />
       </body>
     </html>
   );
