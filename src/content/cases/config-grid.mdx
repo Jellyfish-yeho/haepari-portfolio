@@ -1,0 +1,33 @@
+<CaseSection id="problem">
+
+사내 C# 프로그램을 웹으로 옮기면서, 컬럼 20여 개짜리 표가 있는 화면 약 20개를 만들어야 했습니다. 컬럼과 표시 형식이 화면마다 조금씩 달라, 따로 구현하기에는 작업량이 너무 많았습니다.
+
+</CaseSection>
+
+<CaseSection id="work">
+
+화면들을 분석해 공통으로 쓰이는 목록 표, 파일 첨부 영역, 등록/수정 모달을 공통 컴포넌트로 만들었습니다.
+
+표는 **되도록 설정으로 처리하고, 설정으로 표현하기 어려운 것만 함수로 받는다**는 기준으로 설계했습니다.
+
+```js
+const documentColumns = [
+  { field: "docNo", header: "문서번호", width: 140 },
+  { field: "amount", header: "금액", type: "money", sum: true },
+  { field: "status", header: "상태", format: (value) => STATUS_LABEL[value] },
+];
+```
+
+</CaseSection>
+
+<CaseSection id="result">
+
+신규 화면의 목록 표를 **컬럼 설정만으로** 만들 수 있게 됐습니다.
+
+</CaseSection>
+
+<CaseSection id="retrospective">
+
+일정이 부족해 컬럼 설정을 프론트엔드에 두었습니다. 시간이 더 있었다면 백엔드에서 관리하게 했을 것입니다.
+
+</CaseSection>

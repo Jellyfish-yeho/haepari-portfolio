@@ -1,0 +1,65 @@
+@font-face {
+  font-family: "Pretendard Fallback";
+  font-weight: 400 500;
+  src: local("Malgun Gothic");
+  unicode-range: U+1100-11FF, U+3000-D7FF;
+  size-adjust: 86.4%;
+  ascent-override: 110.2%;
+  descent-override: 27.9%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Pretendard Fallback";
+  font-weight: 400 500;
+  src: local("Malgun Gothic");
+  unicode-range: U+0021-024F, U+2010-203A;
+  size-adjust: 101%;
+  ascent-override: 94.3%;
+  descent-override: 23.9%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Pretendard Fallback";
+  font-weight: 400 500;
+  src: local("Malgun Gothic");
+  unicode-range: U+0020;
+  size-adjust: 71.4%;
+  ascent-override: 133.3%;
+  descent-override: 33.8%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Pretendard Fallback";
+  font-weight: 600 900;
+  src: local("Malgun Gothic Bold");
+  unicode-range: U+1100-11FF, U+3000-D7FF;
+  size-adjust: 86.4%;
+  ascent-override: 110.2%;
+  descent-override: 27.9%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Pretendard Fallback";
+  font-weight: 600 900;
+  src: local("Malgun Gothic Bold");
+  unicode-range: U+0021-024F, U+2010-203A;
+  size-adjust: 101%;
+  ascent-override: 94.3%;
+  descent-override: 23.9%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Pretendard Fallback";
+  font-weight: 600 900;
+  src: local("Malgun Gothic Bold");
+  unicode-range: U+0020;
+  size-adjust: 65.7%;
+  ascent-override: 144.9%;
+  descent-override: 36.7%;
+  line-gap-override: 0%;
+}

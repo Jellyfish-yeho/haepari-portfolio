@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+/* 디자인 토큰: 스펙 9장 (시안 v8) */
+@theme inline {
+  --color-paper: #fbfaf7;
+  --color-surface: #ffffff;
+  --color-ink: #15171c;
+  --color-ink-muted: #4a4d55;
+  --color-ink-subtle: #6e717a;
+  --color-line: #e7e3db;
+  --color-accent: #2c6fb0;
+  --color-deep: #03182c;
+  --color-glow: #9fd4ff;
+
+  /* Pretendard는 layout.tsx에서 import한 dynamic subset CSS가 정의한 이름 */
+  --font-sans: "Pretendard Variable", "Pretendard Fallback", system-ui, -apple-system, sans-serif;
+  --font-pixel: var(--font-galmuri), monospace;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+}
+
+@layer base {
+  body {
+    font-size: 1rem;
+    line-height: 1.7;
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  /* 포커스 표시: 종이 위는 accent, 어두운 배경(data-surface="dark") 위는 glow */
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 4px;
+  }
+  [data-surface="dark"] :focus-visible {
+    outline-color: var(--color-glow);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      transition: none !important;
+      animation: none !important;
+    }
+  }
+
+  @media print {
+    @page {
+      size: A4;
+      margin: 18mm 16mm;
+    }
+
+    main {
+      zoom: 0.875;
+      line-height: 1.55;
+    }
+    h1,
+    h2,
+    h3 {
+      break-after: avoid;
+    }
+    pre,
+    table,
+    figure,
+    li {
+      break-inside: avoid;
+    }
+    main a[href^="http"]::after {
+      content: " (" attr(href) ")";
+      font-weight: 400;
+    }
+  }
+}
