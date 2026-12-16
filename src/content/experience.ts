@@ -27,7 +27,7 @@ export const experience: Experience = {
       team: "FE 1 (주 담당, 리뉴얼 초기 구축 때 다른 FE 일부 지원) / BE 1 / 기획 1",
       stack: ["JSP 운영 → Next.js 리뉴얼(2025.05~)", "Redux-Saga", "React Hook Form"],
       scope:
-        "견적, 금융 심사(외부 심사/본인인증 API), PG 결제/취소, 캔버스 서명 계약서 PDF, 상품/가격정책 관리자 화면",
+        "견적, 금융 심사(외부 심사/본인인증 API), PG 결제/취소(앱 웹뷰에서 네이티브 브릿지로 결제 앱 연동), 캔버스 서명 계약서 PDF, 상품/가격정책 관리자 화면",
       highlight: { title: "옵션 조합별 렌탈 견적 실시간 비교", caseSlug: "rental-pricing" },
     },
     {

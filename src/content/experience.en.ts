@@ -28,7 +28,7 @@ export const experienceEn: Experience = {
       team: "FE 1 (main owner, with partial help from another FE during the initial renewal build) / BE 1 / Planner 1",
       stack: ["JSP in operation → Next.js renewal (2025.05~)", "Redux-Saga", "React Hook Form"],
       scope:
-        "Quotes, credit screening (external screening and identity verification APIs), PG payment and cancellation, contract PDFs with canvas signatures, admin screens for products and pricing policies",
+        "Quotes, credit screening (external screening and identity verification APIs), PG payment and cancellation (connected to a payment app through a native bridge in an in-app WebView), contract PDFs with canvas signatures, admin screens for products and pricing policies",
       highlight: { title: "Real-time comparison of rental quotes by option combination", caseSlug: "rental-pricing" },
     },
     {
