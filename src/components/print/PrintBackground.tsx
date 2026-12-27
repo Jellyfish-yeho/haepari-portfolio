@@ -11,17 +11,17 @@ export function PrintBackground() {
   return (
     <>
       {collaboration.length > 0 ? (
-        <PrintSection id="print-collaboration" title={t.collaboration.label}>
+        <PrintSection id="print-collaboration" title={t.collaboration}>
           <PrintList items={collaboration} />
         </PrintSection>
       ) : null}
       {others.length > 0 ? (
-        <PrintSection id="print-other-projects" title={t.otherProjects.label}>
+        <PrintSection id="print-other-projects" title={t.otherProjects}>
           <PrintList items={others} />
         </PrintSection>
       ) : null}
       {previous.length > 0 ? (
-        <PrintSection id="print-previous" title={t.previous.label}>
+        <PrintSection id="print-previous" title={t.previous}>
           <ul>
             {previous.map((job) => (
               <PrintEntry key={job.name} title={job.name} note={job.role} period={job.period}>
@@ -32,7 +32,7 @@ export function PrintBackground() {
         </PrintSection>
       ) : null}
       {education.length > 0 ? (
-        <PrintSection id="print-education" title={t.education.label}>
+        <PrintSection id="print-education" title={t.education}>
           <PrintList items={education} />
         </PrintSection>
       ) : null}

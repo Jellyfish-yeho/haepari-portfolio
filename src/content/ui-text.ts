@@ -22,7 +22,6 @@ export type UiText = {
   experienceMore: string;
   skills: string;
   contactTitle: string;
-  contactBody: string;
   sendEmail: string;
   analyticsNotice: string;
   experienceTitle: string;
@@ -30,11 +29,11 @@ export type UiText = {
   stack: string;
   scope: string;
   foundation: string;
-  collaboration: { label: string; title: string };
-  otherProjects: { label: string; title: string };
-  previous: { label: string; title: string };
-  education: { label: string; title: string };
-  skillsSection: { label: string; title: string };
+  collaboration: string;
+  otherProjects: string;
+  previous: string;
+  education: string;
+  skillsSection: string;
   skillGroups: { core: string; tools: string };
 };
 
@@ -62,7 +61,6 @@ export const uiText: Record<Locale, UiText> = {
     experienceMore: "경력과 기술 자세히 보기",
     skills: "기술",
     contactTitle: "함께 일할 팀을 찾고 있습니다",
-    contactBody: "이력서를 PDF로 받아 보거나, 이메일로 바로 연락 주세요.",
     sendEmail: "이메일 보내기",
     analyticsNotice: "방문 통계를 위해 Vercel Web Analytics를 사용합니다.",
     experienceTitle: "경력과 기술",
@@ -70,11 +68,11 @@ export const uiText: Record<Locale, UiText> = {
     stack: "스택",
     scope: "담당 범위",
     foundation: "공통 기반",
-    collaboration: { label: "협업", title: "함께 일한 방식" },
-    otherProjects: { label: "기타 프로젝트", title: "그 밖에 만든 것" },
-    previous: { label: "이전 경력", title: "개발 전에 한 일" },
-    education: { label: "학력, 교육, 자격", title: "배운 곳" },
-    skillsSection: { label: "기술", title: "기술별로 어디에 썼나" },
+    collaboration: "협업",
+    otherProjects: "기타 프로젝트",
+    previous: "이전 경력",
+    education: "학력, 교육, 자격",
+    skillsSection: "기술",
     skillGroups: { core: "핵심", tools: "주로 쓴 도구" },
   },
   en: {
@@ -100,7 +98,6 @@ export const uiText: Record<Locale, UiText> = {
     experienceMore: "See full experience and skills",
     skills: "Skills",
     contactTitle: "Looking for a team to work with",
-    contactBody: "Get my résumé as a PDF (in Korean), or email me directly.",
     sendEmail: "Send email",
     analyticsNotice: "This site uses Vercel Web Analytics for visit statistics.",
     experienceTitle: "Experience and skills",
@@ -108,11 +105,11 @@ export const uiText: Record<Locale, UiText> = {
     stack: "Stack",
     scope: "My scope",
     foundation: "Foundation",
-    collaboration: { label: "Collaboration", title: "How I work with others" },
-    otherProjects: { label: "Other projects", title: "Other things I built" },
-    previous: { label: "Previous career", title: "Before development" },
-    education: { label: "Education and certification", title: "Where I learned" },
-    skillsSection: { label: "Skills", title: "Where I used each skill" },
+    collaboration: "Collaboration",
+    otherProjects: "Other projects",
+    previous: "Previous career",
+    education: "Education and certification",
+    skillsSection: "Skills",
     skillGroups: { core: "Core", tools: "Main tools" },
   },
 };

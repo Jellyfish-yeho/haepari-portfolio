@@ -10,8 +10,7 @@ export function ExperienceView({ locale }: { locale: Locale }) {
   const companyTitle = locale === "en" ? `${company.role} at ${company.name}` : `${company.name} ${company.role}`;
   return (
     <div className="mx-auto max-w-[1160px] px-[22px] pt-20 pb-28 min-[860px]:px-10 print:p-0">
-      <p className="font-pixel text-[0.8125rem] text-accent">{t.experience}</p>
-      <h1 className="mt-3 text-[clamp(1.875rem,4vw,3rem)] leading-[1.25] font-[780] tracking-[-0.045em] text-ink">
+      <h1 className="text-[clamp(1.875rem,4vw,3rem)] leading-[1.25] font-[780] tracking-[-0.045em] text-ink">
         {t.experienceTitle}
       </h1>
 
@@ -27,7 +26,7 @@ export function ExperienceView({ locale }: { locale: Locale }) {
 
       {collaboration.length > 0 ? (
         <section aria-labelledby="collaboration" className="mt-24">
-          <SectionHeading label={t.collaboration.label} title={t.collaboration.title} id="collaboration" />
+          <SectionHeading title={t.collaboration} id="collaboration" />
           <ul className="mt-6 grid max-w-[40rem] list-disc gap-2 pl-5 text-[0.9375rem] text-ink-muted marker:text-line">
             {collaboration.map((item) => (
               <li key={item}>{item}</li>
@@ -38,7 +37,7 @@ export function ExperienceView({ locale }: { locale: Locale }) {
 
       {otherProjects.length > 0 ? (
         <section aria-labelledby="other-projects" className="mt-24">
-          <SectionHeading label={t.otherProjects.label} title={t.otherProjects.title} id="other-projects" />
+          <SectionHeading title={t.otherProjects} id="other-projects" />
           <ul className="mt-6 border-t border-ink">
             {otherProjects.map((p) => (
               <li
@@ -58,7 +57,7 @@ export function ExperienceView({ locale }: { locale: Locale }) {
 
       {previous.length > 0 ? (
         <section aria-labelledby="previous" className="mt-24">
-          <SectionHeading label={t.previous.label} title={t.previous.title} id="previous" />
+          <SectionHeading title={t.previous} id="previous" />
           <ul className="mt-6 border-t border-ink">
             {previous.map((job) => (
               <li
@@ -84,7 +83,7 @@ export function ExperienceView({ locale }: { locale: Locale }) {
 
       {education.length > 0 ? (
         <section aria-labelledby="education" className="mt-24">
-          <SectionHeading label={t.education.label} title={t.education.title} id="education" />
+          <SectionHeading title={t.education} id="education" />
           <ul className="mt-6 grid max-w-[40rem] list-disc gap-2 pl-5 text-[0.9375rem] text-ink-muted marker:text-line">
             {education.map((item) => (
               <li key={item}>{item}</li>
@@ -94,7 +93,7 @@ export function ExperienceView({ locale }: { locale: Locale }) {
       ) : null}
 
       <section aria-labelledby="skills" className="mt-24">
-        <SectionHeading label={t.skillsSection.label} title={t.skillsSection.title} id="skills" />
+        <SectionHeading title={t.skillsSection} id="skills" />
         <SkillUsageList locale={locale} />
       </section>
     </div>

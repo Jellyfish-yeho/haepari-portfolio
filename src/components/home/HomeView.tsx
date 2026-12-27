@@ -1,4 +1,3 @@
-import { Fragment } from "react";
 import { Footer } from "@/components/layout/Footer";
 import { SkipLink } from "@/components/layout/SkipLink";
 import { SeaHero } from "@/components/sea/SeaHero";
@@ -29,14 +28,6 @@ export function HomeView({ locale }: { locale: Locale }) {
         <h2 className="text-[clamp(1.75rem,3.4vw,2.75rem)] leading-[1.3] font-[780] tracking-[-0.04em]">
           {t.contactTitle}
         </h2>
-        <p className="mt-4 max-w-[30rem] text-[#bfd6ea]">
-          {t.contactBody.split(/(?<=,)\s+/).map((part, i) => (
-            <Fragment key={part}>
-              {i > 0 ? " " : null}
-              <span className="inline-block">{part}</span>
-            </Fragment>
-          ))}
-        </p>
       </Footer>
     </div>
   );

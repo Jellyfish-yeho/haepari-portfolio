@@ -1,6 +1,6 @@
 type SectionHeadingProps = {
-  // 도트 폰트로 쓰는 짧은 레이블 (예: "기술 사례")
-  label: string;
+  // 제목에 없는 정보만 도트 폰트로 덧붙인다 (예: 재직 기간)
+  label?: string;
   title: string;
   // 섹션으로 바로 가는 주소(#id)에 쓰인다
   id: string;
@@ -11,10 +11,10 @@ export function SectionHeading({ label, title, id, level = 2 }: SectionHeadingPr
   const Heading = level === 2 ? "h2" : "h3";
   return (
     <div>
-      <p className="font-pixel text-[0.8125rem] text-accent">{label}</p>
+      {label ? <p className="mb-3 font-pixel text-[0.8125rem] text-accent">{label}</p> : null}
       <Heading
         id={id}
-        className="mt-3 scroll-mt-24 text-[clamp(1.625rem,3vw,2.375rem)] leading-[1.35] font-bold tracking-[-0.04em] text-ink"
+        className="scroll-mt-24 text-[clamp(1.625rem,3vw,2.375rem)] leading-[1.35] font-bold tracking-[-0.04em] text-ink"
       >
         {title}
       </Heading>

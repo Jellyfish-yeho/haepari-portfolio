@@ -28,22 +28,21 @@ export function ProjectEntry({ project, locale }: { project: Project; locale: Lo
           <dt className="font-semibold text-ink-subtle">{t.scope}</dt>
           <dd className="text-ink-muted">{project.scope}</dd>
         </dl>
-        {project.highlight ? (
-          <div className="mt-5 rounded-xl bg-surface px-5 py-4 shadow-[inset_0_0_0_1px_var(--color-line)]">
-            <p className="font-semibold text-ink">{project.highlight.title}</p>
-            {caseSlug ? (
-              <Link
-                href={`/cases#${caseSlug}`}
-                prefetch={true}
-                hrefLang={locale === "en" ? "ko" : undefined}
-                className="mt-1 inline-block font-pixel text-xs text-accent hover:underline print:hidden"
-              >
-                {t.readCase}
-                <span className="sr-only">: {project.highlight.title}</span>
-                {t.koreanMark ? <span className="ml-1.5 text-ink-subtle">{t.koreanMark}</span> : null}
-              </Link>
-            ) : null}
-          </div>
+        {project.highlight && caseSlug ? (
+          <Link
+            href={`/cases#${caseSlug}`}
+            prefetch={true}
+            hrefLang={locale === "en" ? "ko" : undefined}
+            className="group mt-5 block rounded-xl bg-surface px-5 py-4 shadow-[inset_0_0_0_1px_var(--color-line)] hover:shadow-[inset_0_0_0_1.5px_var(--color-accent)]"
+          >
+            <span className="block font-semibold text-ink">{project.highlight.title}</span>
+            <span className="mt-1 block font-pixel text-xs text-accent group-hover:underline print:hidden">
+              {t.readCase}
+              {t.koreanMark ? <span className="ml-1.5 text-ink-subtle">{t.koreanMark}</span> : null}
+            </span>
+          </Link>
+        ) : project.highlight ? (
+          <p className="mt-5 rounded-xl bg-surface px-5 py-4 shadow-[inset_0_0_0_1px_var(--color-line)] font-semibold text-ink">{project.highlight.title}</p>
         ) : null}
         {project.points?.length ? (
           <ul className="mt-4 grid gap-1.5 text-[0.9375rem] text-ink-muted">

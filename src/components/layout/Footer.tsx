@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { ReactNode } from "react";
 import { content } from "@/content";
 import { uiText, type Locale } from "@/content/ui-text";
@@ -50,6 +51,15 @@ export function Footer({ tone, locale, children }: FooterProps) {
             >
               {uiText[locale].sendEmail}
             </a>
+          </li>
+          <li>
+            <Link
+              href="/print"
+              hrefLang="ko"
+              className="inline-flex h-12 items-center rounded-full bg-white/10 px-5 text-[0.9375rem] font-semibold text-white shadow-[inset_0_0_0_1.5px_rgba(255,255,255,0.5)] transition-transform hover:-translate-y-px"
+            >
+              {uiText[locale].pdfResume}
+            </Link>
           </li>
           <li>
             <a
