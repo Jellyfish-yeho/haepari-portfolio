@@ -1,3 +1,7 @@
+/* 글꼴이 바뀔 때 줄이 달라지지 않게, 기기의 기본 글꼴 폭을 Pretendard에 맞춘다.
+   size-adjust = Pretendard 글자 폭 / 기본 글꼴 글자 폭. 폭이 서로 달라 한글, 영문, 공백을 나눈다. */
+
+/* Windows: 맑은 고딕 */
 @font-face {
   font-family: "Pretendard Fallback";
   font-weight: 400 500;
@@ -61,5 +65,139 @@
   size-adjust: 65.7%;
   ascent-override: 144.9%;
   descent-override: 36.7%;
+  line-gap-override: 0%;
+}
+
+/* iPhone, Mac: 한글은 Apple SD Gothic Neo, 영문과 공백은 Arial */
+@font-face {
+  font-family: "Pretendard Fallback Apple";
+  font-weight: 400 500;
+  src: local("Apple SD Gothic Neo Regular"), local("AppleSDGothicNeo-Regular");
+  unicode-range: U+1100-11FF, U+3000-D7FF;
+  size-adjust: 99.9%;
+  ascent-override: 95.3%;
+  descent-override: 24.1%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Pretendard Fallback Apple";
+  font-weight: 400 500;
+  src: local("Arial"), local("ArialMT");
+  unicode-range: U+0021-024F, U+2010-203A;
+  size-adjust: 101%;
+  ascent-override: 94.3%;
+  descent-override: 23.9%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Pretendard Fallback Apple";
+  font-weight: 400 500;
+  src: local("Arial"), local("ArialMT");
+  unicode-range: U+0020;
+  size-adjust: 90.3%;
+  ascent-override: 105.4%;
+  descent-override: 26.7%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Pretendard Fallback Apple";
+  font-weight: 600 900;
+  src: local("Apple SD Gothic Neo Bold"), local("AppleSDGothicNeo-Bold");
+  unicode-range: U+1100-11FF, U+3000-D7FF;
+  size-adjust: 99.9%;
+  ascent-override: 95.3%;
+  descent-override: 24.1%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Pretendard Fallback Apple";
+  font-weight: 600 900;
+  src: local("Arial Bold"), local("Arial-BoldMT");
+  unicode-range: U+0021-024F, U+2010-203A;
+  size-adjust: 101%;
+  ascent-override: 94.3%;
+  descent-override: 23.9%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Pretendard Fallback Apple";
+  font-weight: 600 900;
+  src: local("Arial Bold"), local("Arial-BoldMT");
+  unicode-range: U+0020;
+  size-adjust: 83.1%;
+  ascent-override: 114.6%;
+  descent-override: 29.0%;
+  line-gap-override: 0%;
+}
+
+/* Android: Noto Sans CJK. 굵은 글꼴이 따로 없는 기기는 보통 굵기로 폭만 맞춘다 */
+@font-face {
+  font-family: "Pretendard Fallback Android";
+  font-weight: 400 500;
+  src: local("Noto Sans CJK KR"), local("Noto Sans CJK KR Regular"), local("NotoSansCJKkr-Regular");
+  unicode-range: U+1100-11FF, U+3000-D7FF;
+  size-adjust: 93.9%;
+  ascent-override: 101.4%;
+  descent-override: 25.7%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Pretendard Fallback Android";
+  font-weight: 400 500;
+  src: local("Noto Sans CJK KR"), local("Noto Sans CJK KR Regular"), local("NotoSansCJKkr-Regular");
+  unicode-range: U+0021-024F, U+2010-203A;
+  size-adjust: 96%;
+  ascent-override: 99.2%;
+  descent-override: 25.1%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Pretendard Fallback Android";
+  font-weight: 400 500;
+  src: local("Noto Sans CJK KR"), local("Noto Sans CJK KR Regular"), local("NotoSansCJKkr-Regular");
+  unicode-range: U+0020;
+  size-adjust: 112%;
+  ascent-override: 85.0%;
+  descent-override: 21.5%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Pretendard Fallback Android";
+  font-weight: 600 900;
+  src: local("Noto Sans CJK KR Bold"), local("NotoSansCJKkr-Bold"), local("Noto Sans CJK KR"), local("Noto Sans CJK KR Regular"), local("NotoSansCJKkr-Regular");
+  unicode-range: U+1100-11FF, U+3000-D7FF;
+  size-adjust: 93.9%;
+  ascent-override: 101.4%;
+  descent-override: 25.7%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Pretendard Fallback Android";
+  font-weight: 600 900;
+  src: local("Noto Sans CJK KR Bold"), local("NotoSansCJKkr-Bold"), local("Noto Sans CJK KR"), local("Noto Sans CJK KR Regular"), local("NotoSansCJKkr-Regular");
+  unicode-range: U+0021-024F, U+2010-203A;
+  size-adjust: 96%;
+  ascent-override: 99.2%;
+  descent-override: 25.1%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Pretendard Fallback Android";
+  font-weight: 600 900;
+  src: local("Noto Sans CJK KR Bold"), local("NotoSansCJKkr-Bold"), local("Noto Sans CJK KR"), local("Noto Sans CJK KR Regular"), local("NotoSansCJKkr-Regular");
+  unicode-range: U+0020;
+  size-adjust: 101.7%;
+  ascent-override: 93.6%;
+  descent-override: 23.7%;
   line-gap-override: 0%;
 }

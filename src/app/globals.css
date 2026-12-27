@@ -13,7 +13,8 @@
   --color-glow: #9fd4ff;
 
   /* Pretendard는 layout.tsx에서 import한 dynamic subset CSS가 정의한 이름 */
-  --font-sans: "Pretendard Variable", "Pretendard Fallback", system-ui, -apple-system, sans-serif;
+  --font-sans: "Pretendard Variable", "Pretendard Fallback", "Pretendard Fallback Apple",
+    "Pretendard Fallback Android", system-ui, -apple-system, sans-serif;
   --font-pixel: var(--font-galmuri), monospace;
   --font-mono: var(--font-jetbrains), ui-monospace, monospace;
 }
